@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "小白代码外挂 - 一套拖进 AI 对话框就能大幅提升编码体验的模板工具包",
   "bin": {
-    "vibe-coding-plugins": "./bin/index.js"
+    "vibe-coding-plugins": "bin/index.js"
   },
   "files": [
     "bin/",
